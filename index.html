@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Emergency Service Directory</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- DaisyUI CDN (for quick use with Tailwind CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/daisyui@2.58.0/dist/full.js"></script>
+
+</head>
+<body class="bg-emerald-50">
+
+  <!-- NAVBAR -->
+  <header class="bg-white ">
+    <div class="  mx-auto px-4 md:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <div class="flex items-center gap-3">
+          <!-- logo  -->
+          <div class="w-10 h-10 rounded-full flex items-center justify-center">
+            <img src="assets/logo.png" alt="Logo" class="w-8 h-8 object-contain">
+           
+          </div>
+          <div>
+            <div class="text-lg font-bold text-[#006747]">Emergency<br>Service</div>
+            
+          </div>
+        </div>
+    <!-- Right side content -->
+     
+      <div class="flex items-center gap-5">
+        <!-- heart icon -->
+        <div class="flex items-center gap-2 px-2 p-1 rounded-full bg-emerald-50 ">
+          <span class="text-sm font-bold text-gray-700 heart-count">0</span>
+          <img src="assets/heart.png" alt="Heart Icon" class="w-6 h-6 object-contain ">
+      </div>
+      <!-- coin icon -->
+      <div class="flex items-center gap-2  px-2 p-1 rounded-full bg-emerald-50">
+        <span class="text-sm font-bold text-gray-700 coin-count">100</span>
+        <img src="assets/coin.png" alt="Coin Icon" class="w-6 h-6 object-contain">
+      </div>
+      <!-- copy -->
+       <div>
+        <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl bg-green-600 text-white px-5 py-1 rounded-full ">Copy</button>
+
+       </div>
+
+      </div>
+      </header>
+
+      <!-- Green Banner -->
+ <section class="bg-gradient-to-r  bg-gradient-to-br from-[#013223] via-[#006747] to-[#013223] text-white py-12">
+    <div class="container mx-auto px-4 md:px-6 lg:px-8 text-center">
+      <div class="max-w-3xl mx-auto">
+        <div class=" items-center  gap-3">
+          <!-- circular govt emblem -->
+          <div class=" flex items-center justify-center  ">
+            <img src ="assets/logo.png" alt="Government Emblem" class="w-92 h-16 object-contain">
+          </div>
+          <div>
+            <h1 class="text-2xl md:text-3xl font-bold mt-5">Emergency Service Directory</h1>
+            <p class="text-xs md:text-sm opacity-90 mt-1">Government Emergency Services at Your Fingertip – A Project by  Government of the People’s Republic of Bangladesh</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- card and sidebar -->
+     <main class="container mx-auto px-4 md:px-6 lg:px-8 mt-8">
+        <div class= "grid grid-cols-1 lg:grid-cols-12 gap-6">
+            <!-- card -->
+             <section class="lg:col-span-9">
+               <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- card 1 -->
+                <div class="card  shadow-sm bg-white rounded-lg">
+<figure class="px-5 pt-5 flex justify-between ">
+    <div class=" h-12 w-12 rounded-lg px-2 bg-rose-50">
+        <img src="assets/emergency.png" alt="Emergency" class="w-10 h-10 object-cover rounded-t-lg">
+    </div>
+
+     <button class="ml-auto">
+      <img src="assets/heart.png" alt="Heart Icon" class="w-5 h-5 object-contain heart-icon"> ">
+    </button>
+   
+
+</figure >
+<div class="card-body p-5">
+    <h2 class="card-title text-lg font-bold text-gray-800">
+        National Emergency Number
+        
+    </h2>
+    <p class="text-gray-800">
+       National Emergency
+    </p>
+    <div class="card-actions justify-end mt-5">
+        <div class="badge badge-outline text-2xl font-bold">999</div>
+        <div class="badge badge-outline  w-10 px-2 rounded-full bg-gray-100 ">All</div>
+    </div>
+</div>
+<!-- button -->
+ <div class="flex justify-between m-5 gap-2">
+    <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl border w-40 rounded-lg"><span class="text-[#808080]">Copy</span></button>
+    <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg
+     xl:btn-xl border w-40 bg-green-600 text-white rounded-lg call-btn">Call</button>
+ </div>
+
+                </div>
+                <!-- card 2 -->
+                 <div class="card  shadow-sm bg-white rounded-lg">
+<figure class="px-5 pt-5 flex justify-between">
+    <div class=" h-12 w-12 rounded-lg px-2 bg-blue-50">
+        <img src="assets/police.png" alt="Emergency" class="w-10 h-10 object-cover rounded-t-lg">
+    </div>
+
+     <button class="ml-auto">
+      <img src="assets/heart.png" alt="Heart Icon" class="w-5 h-5 object-contain heart-icon">
+    </button>
+
+</figure >
+<div class="card-body p-5">
+    <h2 class="card-title text-lg font-bold text-gray-800">
+       Police Helpline Number
+        
+    </h2>
+    <p class="text-gray-800">
+       Police 
+    </p>
+    <div class="card-actions justify-end mt-5">
+        <div class="badge badge-outline text-2xl font-bold">999</div>
+        <div class="badge badge-outline  w-10 px-2 rounded-full bg-gray-100 ">All</div>
+    </div>
+</div>
+<!-- button -->
+ <div class="flex justify-between m-5 gap-2">
+    <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl border w-40 rounded-lg"><span class="text-[#808080]">Copy</span></button>
+    <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg
+     xl:btn-xl border w-40 bg-green-600 text-white rounded-lg call-btn">Call</button>
+ </div>
+
+                </div>
+                <!-- card 3 -->
+                 <div class="card  shadow-sm bg-white rounded-lg">
+<figure class="px-5 pt-5 flex justify-between">
+    <div class=" h-12 w-12 rounded-lg px-2 bg-rose-50">
+        <img src="assets/ambulance.png" alt="Emergency" class="w-10 h-10 object-cover rounded-t-lg">
+    </div>
+
+     <button class="ml-auto">
+      <img src="assets/heart.png" alt="Heart Icon" class="w-5 h-5 object-contain heart-icon">
+    </button>
+    
+
+</figure >
+<div class="card-body p-5">
+    <h2 class="card-title text-lg font-bold text-gray-800">
+       Ambulance Service
+
+    </h2>
+    <p class="text-gray-800">
+        Ambulance  </p>
+    <div class="card-actions justify-end mt-5">
+        <div class="badge badge-outline text-2xl font-bold">1994-999999</div>
+        <div class="badge badge-outline  w-10 px-2 rounded-full bg-gray-100 ">Health </div>
+    </div>
+</div>
+<!-- button -->
+ <div class="flex justify-between m-5 gap-2">
+    <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl border w-40 rounded-lg"><span class="text-[#808080]">Copy</span></button>
+    <button class="btn btn-xs sm:btn-sm md:btn-md
+    lg:btn-lg xl:btn-xl border w-40 bg-green-600 text-white rounded-lg call-btn">Call</button>
+ </div>
+
+                </div>
+                <!-- card 4 -->
+                 <div class="card  shadow-sm bg-white rounded-lg">        
+<figure class="px-5 pt-5 flex justify-between">
+    <div class=" h-12 w-12 rounded-lg px-2 bg-rose-50">
+        <img src="assets/fire-service.png" alt="Emergency" class="w-10 h-10 object-cover rounded-t-lg">
+    </div>
+
+     <button class="ml-auto">
+      <img src="assets/heart.png" alt="Heart Icon" class="w-5 h-5 object-contain heart-icon">
+    </button>
+
+</figure >
+<div class="card-body p-5">
+    <h2 class="card-title text-lg font-bold text-gray-800">
+        Fire Service Number
+
+    </h2>
+    <p class="text-gray-800">
+          Fire Service    </p>
+    <div class="card-actions justify-end mt-5">
+        <div class="badge badge-outline text-2xl font-bold">999</div>
+        <div class="badge badge-outline  w-10 px-2 rounded-full bg-gray-100 ">Fire </div>
+    </div>
+</div>
+<!-- button -->
+ <div class="flex justify-between m-5 gap-2">
+    <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl border w-40 rounded-lg"><span class="text-[#808080]">Copy</span></button>
+    <button class="btn btn-xs sm:btn-sm md:btn-md
+    lg:btn-lg xl:btn-xl border w-40 bg-green-600 text-white rounded-lg call-btn">Call</button>
+ </div>
+
+                </div>
+                <!-- card 5 -->
+                 <div class="card  shadow-sm bg-white rounded-lg"> 
+<figure class="px-5 pt-5 flex">
+    <div class=" h-12 w-12 rounded-lg px-2 bg-rose-50">
+        <img src="assets/emergency.png" alt="Emergency" class="w-10 h-10 object-cover rounded-t-lg">
+    </div>
+
+     <button class="ml-auto">
+      <img src="assets/heart.png" alt="Heart Icon" class="w-5 h-5 object-contain heart-icon">
+    </button>
+
+</figure >
+<div class="card-body p-5">
+    <h2 class="card-title text-lg font-bold text-gray-800">
+Women & Child Helpline
+    </h2>
+    <p class="text-gray-800">
+Women & Child Helpline    </p>
+    <div class="card-actions justify-end mt-5">
+        <div class="badge badge-outline text-2xl font-bold">109</div>
+        <div class="badge badge-outline  w-10 px-2 rounded-full bg-gray-100 ">Help</div>
+    </div>
+</div>
+<!-- button -->
+ <div class="flex justify-between m-5 gap-2">
+    <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl border w-40 rounded-lg"><span class="text-[#808080]">Copy</span></button>
+    <button class="btn btn-xs sm:btn-sm md:btn-md
+    lg:btn-lg xl:btn-xl border w-40 bg-green-600 text-white rounded-lg call-btn">Call</button>
+ </div>
+
+                </div>
+                <!-- card 6 -->
+                  <div class="card  shadow-sm bg-white rounded-lg">
+<figure class="px-5 pt-5 flex justify-between">
+    <div class=" h-12 w-12 rounded-lg px-2 bg-rose-50">
+        <img src="assets/emergency.png" alt="Emergency" class="w-10 h-10 object-cover rounded-t-lg">
+    </div>
+
+     <button class="ml-auto">
+      <img src="assets/heart.png" alt="Heart Icon" class="w-5 h-5 object-contain heart-icon">
+    </button>
+
+</figure >
+<div class="card-body p-5">
+    <h2 class="card-title text-lg font-bold text-gray-800">
+       Anti-Corruption Helpline
+    </h2>
+    <p class="text-gray-800">
+Anti-Corruption    </p>
+    <div class="card-actions justify-end mt-5">
+        <div class="badge badge-outline text-2xl font-bold">106</div>
+        <div class="badge badge-outline  w-10 px-2 rounded-full bg-gray-100 ">Govt               </div>
+    </div>
+</div>
+<!-- button -->
+ <div class="flex justify-between m-5 gap-2">
+    <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl border w-40 rounded-lg"><span class="text-[#808080]">Copy</span></button>
+    <button class="btn btn-xs sm:btn-sm md:btn-md 
+    lg:btn-lg xl:btn-xl border w-40 bg-green-600 text-white rounded-lg call-btn">Call</button>
+ </div>
+
+                </div>
+                <!-- card 7 -->
+                 <div class="card  shadow-sm bg-white rounded-lg">
+<figure class="px-5 pt-5 flex justify-between">
+    <div class=" h-12 w-12 rounded-lg px-2 bg-rose-50">
+        <img src="assets/Bangladesh-Railway.png" alt="Emergency" class="w-10 h-10 object-cover rounded-t-lg">
+    </div>
+
+     <button class="ml-auto">
+      <img src="assets/heart.png" alt="Heart Icon" class="w-5 h-5 object-contain heart-icon">
+    </button>
+
+</figure >
+<div class="card-body p-5">
+    <h2 class="card-title text-lg font-bold text-gray-800">
+      Bangladesh Railway Helpline 
+
+    </h2>
+    <p class="text-gray-800">
+       Bangladesh Railway
+    </p>
+    <div class="card-actions justify-end mt-5">
+        <div class="badge badge-outline text-2xl font-bold">163 </div>
+        <div class="badge badge-outline  w-10 px-2 rounded-full bg-gray-100 ">Travel</div>
+    </div>
+</div>
+<!-- button -->
+ <div class="flex justify-between m-5 gap-2">
+    <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl border w-40 rounded-lg"><span class="text-[#808080]">Copy</span></button>
+    <button class="btn btn-xs sm:btn-sm md:btn-md 
+    lg:btn-lg xl:btn-xl border w-40 bg-green-600 text-white rounded-lg call-btn">Call</button>
+ </div>
+
+                </div>
+                <!-- card 8 -->
+                  <div class="card  shadow-sm bg-white rounded-lg">
+                    <figure class="px-5 pt-5 flex justify-between">
+    <div class=" h-12 w-12 rounded-lg px-2 bg-rose-50">
+        <img src="assets/brac.png" alt="Emergency" class="w-10 h-10 object-cover rounded-t-lg">
+    </div>
+    
+     <button class="ml-auto">
+      <img src="assets/heart.png" alt="Heart Icon" class="w-5 h-5 object-contain heart-icon">
+    </button>
+
+</figure >
+<div class="card-body p-5">
+    <h2 class="card-title text-lg font-bold text-gray-800">
+       Brac Helpline
+
+    </h2>
+    <p class="text-gray-800">
+       Brac
+    </p>
+    <div class="card-actions justify-end mt-5">
+        <div class="badge badge-outline text-2xl font-bold">16445</div>
+        <div class="badge badge-outline  w-10 px-2 rounded-full bg-gray-100 ">NGO</div>
+    </div>
+</div>
+<!-- button -->
+ <div class="flex justify-between m-5 gap-2">
+    <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl border w-40 rounded-lg"><span class="text-[#808080]">Copy</span></button>
+    <button class="btn btn-xs sm:btn-sm md:btn-md 
+    lg:btn-lg xl:btn-xl border w-40 bg-green-600 text-white rounded-lg call-btn">Call</button>
+ </div>
+
+                </div>
+                <!-- card 9 -->
+                    <div class="card  shadow-sm bg-white rounded-lg">
+                        <figure class="px-5 pt-5 ">
+    <div class=" h-12 w-12 rounded-lg px-2 bg-rose-50">
+        <img src="assets/emergency.png" alt="Emergency" class="w-10 h-10 object-cover rounded-t-lg">
+    </div>
+    
+
+</figure >
+<div class="card-body p-5">
+    <h2 class="card-title text-lg font-bold text-gray-800">
+      Electricity Helpline
+
+    </h2>
+    <p class="text-gray-800">
+     Electricity Outage
+    </p>
+    <div class="card-actions justify-end mt-5">
+        <div class="badge badge-outline text-2xl font-bold">16216</div>
+        <div class="badge badge-outline  w-10 px-2 rounded-full bg-gray-100 ">Electricity</div>
+    </div>
+</div>
+<!-- button -->
+ <div class="flex justify-between m-5 gap-2">
+    <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl border w-40 rounded-lg"><span class="text-[#808080]">Copy</span></button>
+    <button class="btn btn-xs sm:btn-sm md:btn-md 
+    lg:btn-lg xl:btn-xl border w-40 bg-green-600 text-white rounded-lg call-btn">Call</button>
+ </div>
+
+                    </div> 
+             </section>
+
+             <!-- Call History -->
+               <aside class="lg:col-span-3">
+        <div class="bg-white rounded-2xl p-5 card-shadow border border-white/70">
+          <div class="flex items-center justify-between mb-4">
+            <h4 class="font-semibold text-gray-800">Call History</h4>
+            <button class="btn btn-xs btn-outline normal-case clear-history-btn">Clear</button>
+          </div>
+
+        <div class="space-y-3 max-h-[66vh] overflow-auto pr-2 call-history-list">
+
+        </div>
+          
+     </main>
+    <!-- js section -->
+     <script src="script.js"></script>
+
+     </body>
+</html>
+    
